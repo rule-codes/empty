@@ -1,0 +1,8 @@
+description: "The empty value — a storage-less Empty<Element> type shared across the primitives family."
+topics:
+  - primitives
+  - empty
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
