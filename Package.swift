@@ -13,9 +13,6 @@ let package = Package(
     ],
     products: [
         .library(name: "Empty", targets: ["Empty"]),
-
-        .library(name: "Empty Foundation Integration", targets: ["Empty Foundation Integration"]),
-        .library(name: "Empty Test Support", targets: ["Empty Test Support"]),
     ],
     dependencies: [],
     targets: [
@@ -24,26 +21,10 @@ let package = Package(
             dependencies: [],
             path: "Sources/Empty"
         ),
-
-        .target(
-            name: "Empty Foundation Integration",
-            dependencies: [
-                .target(name: "Empty")
-            ],
-            path: "Sources/Empty Foundation Integration"
-        ),
-        .target(
-            name: "Empty Test Support",
-            dependencies: [
-                .target(name: "Empty")
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Empty Tests",
             dependencies: [
-                .target(name: "Empty"),
-                .target(name: "Empty Test Support"),
+                .target(name: "Empty")
             ],
             path: "Tests/Empty Tests"
         ),
