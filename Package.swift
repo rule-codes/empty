@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Empty", targets: ["Empty"]),
+        .library(name: "Empty", targets: ["Empty"])
     ],
     dependencies: [],
     targets: [
