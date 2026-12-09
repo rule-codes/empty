@@ -1,6 +1,6 @@
 # empty
 
-Use this package when a generic position typed over an `Element` needs a value that stands for "no element at all": a zero-element input, container or case that other packages build behaviour on (an empty renderer, an empty iterator). Start from `Empty<Element>`. When exactly one element must be carried instead, use the sibling package swift-single.
+Use this package when a generic position typed over an `Element` needs a value that stands for "no element at all": a zero-element input, container or case that other packages build behaviour on (an empty renderer, an empty iterator). Start from `Empty<Element>`. When exactly one element must be carried instead, use the sibling package single.
 
 ## Laws
 
