@@ -1,8 +1,29 @@
 # empty
 
-Use this package when a generic position typed over an `Element` needs a value that stands for "no element at all": a zero-element input, container or case that other packages build behaviour on (an empty renderer, an empty iterator). Start from `Empty<Element>`. When exactly one element must be carried instead, use the sibling package single.
+Use this package when a generic position typed over an Element needs a value that stands for "no element at all": a zero-element input, container or case that other packages build behaviour on (an empty renderer, an empty iterator).
+
+Class: atom.
+
+## Products
+
+- `Empty` (library)
+- `Empty Test Support` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Empty
+
+- `Empty` (struct)
 
 ## Laws
 
-- An `Empty<Element>` never holds an `Element` and occupies no storage: its size is zero for every `Element`, so carrying one costs nothing.
-- Every `Empty<Element>` value is interchangeable with every other of the same `Element`; there is no state to tell them apart.
+- `Empty.Laws.interchangeability(_:_:)`
+- `Empty.Laws.layout()`
