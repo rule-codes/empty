@@ -47,7 +47,7 @@ extension `Empty Tests`.`Empty values preserve zero storage and element capabili
         assertSendable(Empty<Token>())
     }
 
-    @Test
+    @Test(.timeLimit(.minutes(1)))
     func `An empty value is sendable for an element that is not`() async {
         let empty = Empty<NotSendable>()
         let equal = await Task { empty == Empty<NotSendable>() }.value
