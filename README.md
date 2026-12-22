@@ -4,6 +4,14 @@ Use this package when a generic position typed over an Element needs a value tha
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/empty", branch: "main")`
+- `.product(name: "Empty", package: "empty")`
+- `.product(name: "Empty Test Support", package: "empty")`
+
 ## Products
 
 - `Empty` (library)
@@ -22,6 +30,10 @@ Class: atom.
 ### Empty
 
 - `Empty` (struct)
+
+### Empty_Test_Support
+
+- `Empty.Laws` (enum)
 
 ## Laws
 
