@@ -2,7 +2,6 @@ public import Empty
 
 extension Empty where Element: ~Copyable & ~Escapable {
 
-    @frozen
     public enum Laws {}
 }
 
