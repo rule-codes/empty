@@ -1,5 +1,6 @@
 import Empty
 import Empty_Test_Support
+import Standard_Library_Extensions_Test_Support
 import Testing
 
 enum `Empty Tests` {}
@@ -47,7 +48,7 @@ extension `Empty Tests`.`Empty values preserve zero storage and element capabili
         assertSendable(Empty<Token>())
     }
 
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `An empty value is sendable for an element that is not`() async {
         let empty = Empty<NotSendable>()
         let equal = await Task { empty == Empty<NotSendable>() }.value

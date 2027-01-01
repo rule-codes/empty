@@ -15,7 +15,7 @@ let package = Package(
         .library(name: "Empty", targets: ["Empty"]),
         .library(name: "Empty Test Support", targets: ["Empty Test Support"]),
     ],
-    dependencies: [],
+    dependencies: [.package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main")],
     targets: [
         .target(
             name: "Empty",
@@ -34,6 +34,7 @@ let package = Package(
             dependencies: [
                 .target(name: "Empty"),
                 .target(name: "Empty Test Support"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ],
             path: "Tests/Empty Tests"
         ),
